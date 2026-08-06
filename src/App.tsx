@@ -32,12 +32,12 @@ const documents: Record<DocumentRouteKey, LegalDocument> = {
   privacy: buildDocument(
     privacySource,
     'Data & Permissions',
-    'How Ling Craft handles sign-in, learning data, audio, ads, and storage across the product.',
+    'How English Stories with AI handles sign-in, learning data, audio, ads, and storage across the product.',
   ),
   terms: buildDocument(
     termsSource,
     'Rights & Responsibilities',
-    'The conditions for using Ling Craft, including acceptable use, AI output caveats, and service limits.',
+    'The conditions for using English Stories with AI, including acceptable use, AI output caveats, and service limits.',
   ),
 }
 
@@ -259,10 +259,10 @@ function App() {
           onClick={() => navigateTo('/', setRoute)}
           aria-label="Go to legal home"
         >
-          <img className="brand-logo desktop-logo" src={logoWithText} alt="Ling Craft Legal Center" />
+          <img className="brand-logo desktop-logo" src={logoWithText} alt="English Stories with AI Legal Center" />
           <div className="brand-mobile-container">
-            <img className="brand-logo-compact" src={appIcon} alt="Ling Craft Icon" />
-            <span className="brand-title">Ling Craft <span className="brand-subtitle">Legal</span></span>
+            <img className="brand-logo-compact" src={appIcon} alt="English Stories with AI Icon" />
+            <span className="brand-title">English Stories with AI <span className="brand-subtitle">Legal</span></span>
           </div>
         </button>
 
@@ -302,10 +302,10 @@ function App() {
         <section className="landing-panel">
           <div className="landing-copy simple-home">
             <div className="landing-logo-container">
-              <img className="landing-icon" src={appIcon} alt="Ling Craft App Icon" />
+              <img className="landing-icon" src={appIcon} alt="English Stories with AI App Icon" />
             </div>
             <p className="eyebrow">Legal Center</p>
-            <h1>Simple access to Ling Craft policies.</h1>
+            <h1>Simple access to English Stories with AI policies.</h1>
             <p className="lede">
               Read the privacy policy, terms of use, or request support and data deletion in one place.
             </p>
@@ -335,7 +335,7 @@ function App() {
             <p className="lede">
               Official support and account-deletion resource for English Stories with AI
               (<code>com.nxdinh94.ling_craft</code>), the Google Play app published by Alexander
-              Dson. Contact the Ling Craft team for help, privacy questions, or account and data
+              Dson. Contact the English Stories with AI support team for help, privacy questions, or account and data
               deletion requests.
             </p>
             <div className="cta-row support-action-row">
@@ -426,7 +426,7 @@ function App() {
             <ul className="doc-list-styled delete-warnings">
               <li>
                 <span className="warning-bullet">✓</span>
-                <div className="step-text">Account profile data linked to your authenticated Ling Craft account.</div>
+                <div className="step-text">Account profile data linked to your authenticated English Stories with AI account.</div>
               </li>
               <li>
                 <span className="warning-bullet">✓</span>

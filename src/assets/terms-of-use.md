@@ -1,16 +1,16 @@
-# Terms of Use
+# English Stories with AI Terms of Use
 
 Effective date: June 3, 2026
 
-These Terms of Use govern use of the Ling Craft project and app (`Ling Craft`) operated by Nguyen Xuan Dinh as of June 3, 2026.
+These Terms of Use govern use of the English Stories with AI app (`com.nxdinh94.ling_craft`), published on Google Play by Alexander Dson and operated by Nguyen Xuan Dinh, as of June 3, 2026.
 
 ## 1. Acceptance of Terms
 
-By accessing or using Ling Craft, you agree to these Terms of Use. If you do not agree, do not use the app.
+By accessing or using English Stories with AI, you agree to these Terms of Use. If you do not agree, do not use the app.
 
 ## 2. Description of the Service
 
-Ling Craft is an English-learning application that currently includes features such as:
+English Stories with AI is an English-learning application that currently includes features such as:
 
 - User authentication
 - AI-generated learning content
@@ -54,7 +54,7 @@ You grant the app operator and required service providers a limited right to pro
 
 ## 6. AI Features and Output
 
-Ling Craft uses external AI services for some generation, vocabulary, speech, and transcription functions.
+English Stories with AI uses external AI services for some generation, vocabulary, speech, and transcription functions.
 
 You understand and agree that:
 
@@ -62,7 +62,7 @@ You understand and agree that:
 - The app does not guarantee correctness, originality, fitness for purpose, or uninterrupted availability of AI outputs
 - You are responsible for reviewing and deciding how to use generated content
 
-Ling Craft is not a substitute for professional educational, legal, medical, financial, or other expert advice.
+English Stories with AI is not a substitute for professional educational, legal, medical, financial, or other expert advice.
 
 ## 7. Voice, Audio, and Microphone Features
 
@@ -117,7 +117,7 @@ If applicable law does not allow certain limitations, those limitations apply on
 
 ## 15. Privacy
 
-Your use of Ling Craft is also subject to the Privacy Policy. Please review the privacy document for details about data handling and third-party processing.
+Your use of English Stories with AI is also subject to the Privacy Policy. Please review the privacy document for details about data handling and third-party processing.
 
 ## 16. Changes to These Terms
 
@@ -125,7 +125,7 @@ These Terms of Use should be updated when the product, monetization, data flows,
 
 ## 17. Governing Details and Contact
 
-Ling Craft is operated by Nguyen Xuan Dinh.
+English Stories with AI is operated by Nguyen Xuan Dinh.
 
 For legal or support questions, contact:
 
