@@ -331,11 +331,18 @@ function App() {
         <section className="support-layout">
           <article className="support-card support-hero">
             <p className="eyebrow">Support</p>
-            <h1>Ling Craft Help &amp; Support</h1>
+            <h1>English Stories with AI Support</h1>
             <p className="lede">
-              Contact our team, ask privacy questions, or request deletion of your account and
-              associated data.
+              Official support and account-deletion resource for English Stories with AI
+              (<code>com.nxdinh94.ling_craft</code>), the Google Play app published by Alexander
+              Dson. Contact the Ling Craft team for help, privacy questions, or account and data
+              deletion requests.
             </p>
+            <div className="cta-row support-action-row">
+              <a className="cta-primary support-action" href="#delete-account-and-data">
+                Request account deletion
+              </a>
+            </div>
           </article>
 
           <article className="support-card">
@@ -376,18 +383,32 @@ function App() {
 
           <article id="delete-account-and-data" className="support-card">
             <h2>Delete your account and data</h2>
+            <p className="doc-paragraph deletion-intro">
+              To request deletion of your English Stories with AI account and associated
+              account-linked data, follow these steps. You do not need to reinstall the app to
+              start a request.
+            </p>
             <ul className="doc-list-styled">
               <li>
                 <div className="step-num">1</div>
-                <div className="step-text">Send an email to <code>nguyenxuandinh336@gmail.com</code> with the subject <code>Delete my Ling Craft account</code>.</div>
+                <div className="step-text">
+                  Send an email to{' '}
+                  <a
+                    className="inline-link"
+                    href="mailto:nguyenxuandinh336@gmail.com?subject=Delete%20my%20English%20Stories%20with%20AI%20account"
+                  >
+                    nguyenxuandinh336@gmail.com
+                  </a>{' '}
+                  with the subject <code>Delete my English Stories with AI account</code>.
+                </div>
               </li>
               <li>
                 <div className="step-num">2</div>
-                <div className="step-text">In the email, include the email address linked to your Ling Craft account.</div>
+                <div className="step-text">In the email, include the email address linked to your English Stories with AI account.</div>
               </li>
               <li>
                 <div className="step-num">3</div>
-                <div className="step-text">State clearly whether you want to delete only your account access or your account together with related stored data.</div>
+                <div className="step-text">Request deletion of your entire account and all associated account-linked data together.</div>
               </li>
               <li>
                 <div className="step-num">4</div>
@@ -395,7 +416,7 @@ function App() {
               </li>
               <li>
                 <div className="step-num">5</div>
-                <div className="step-text">After verification, the deletion request will be processed and your remote account data will be removed where applicable.</div>
+                <div className="step-text">After verification, your server-side account and associated account-linked data will be deleted. If the app is still installed, use its in-app deletion path to clear local-only device data; otherwise, uninstall the app or clear its local storage.</div>
               </li>
             </ul>
           </article>
@@ -409,11 +430,11 @@ function App() {
               </li>
               <li>
                 <span className="warning-bullet">✓</span>
-                <div className="step-text">Remote learning data such as saved preferences, vocabulary-related records, and related account-linked content stored for app operation.</div>
+                <div className="step-text">Server-side account data, including saved preferences, vocabulary-related records, and other account-linked content stored for English Stories with AI.</div>
               </li>
               <li>
                 <span className="warning-bullet">⚠️</span>
-                <div className="step-text">Local data on your device is not removed automatically by an email request. You should also uninstall the app or clear local app storage on your device if needed.</div>
+                <div className="step-text">Local-only data on your device cannot be removed by an email request after the app is installed. Use the in-app deletion path, or clear local app storage and uninstall the app if needed.</div>
               </li>
             </ul>
           </article>

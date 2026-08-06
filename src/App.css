@@ -426,6 +426,28 @@
   margin: 12px auto 0;
 }
 
+.support-action-row {
+  margin-top: 24px;
+}
+
+.support-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.inline-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.deletion-intro {
+  margin-top: 12px;
+}
+
 /* Contact iOS group style list */
 .contact-list {
   display: grid;
