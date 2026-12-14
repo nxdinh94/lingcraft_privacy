@@ -32,12 +32,12 @@ const documents: Record<DocumentRouteKey, LegalDocument> = {
   privacy: buildDocument(
     privacySource,
     'Data & Permissions',
-    'How English Stories with AI handles sign-in, learning data, audio, ads, and storage across the product.',
+    'How LingCraft: Learn English Daily handles sign-in, learning data, audio, ads, and storage across the product.',
   ),
   terms: buildDocument(
     termsSource,
     'Rights & Responsibilities',
-    'The conditions for using English Stories with AI, including acceptable use, AI output caveats, and service limits.',
+    'The conditions for using LingCraft: Learn English Daily, including acceptable use, AI output caveats, and service limits.',
   ),
 }
 
@@ -259,10 +259,10 @@ function App() {
           onClick={() => navigateTo('/', setRoute)}
           aria-label="Go to legal home"
         >
-          <img className="brand-logo desktop-logo" src={logoWithText} alt="English Stories with AI Legal Center" />
+          <img className="brand-logo desktop-logo" src={logoWithText} alt="LingCraft: Learn English Daily Legal Center" />
           <div className="brand-mobile-container">
-            <img className="brand-logo-compact" src={appIcon} alt="English Stories with AI Icon" />
-            <span className="brand-title">English Stories with AI <span className="brand-subtitle">Legal</span></span>
+            <img className="brand-logo-compact" src={appIcon} alt="LingCraft: Learn English Daily Icon" />
+            <span className="brand-title">LingCraft: Learn English Daily <span className="brand-subtitle">Legal</span></span>
           </div>
         </button>
 
@@ -302,10 +302,10 @@ function App() {
         <section className="landing-panel">
           <div className="landing-copy simple-home">
             <div className="landing-logo-container">
-              <img className="landing-icon" src={appIcon} alt="English Stories with AI App Icon" />
+              <img className="landing-icon" src={appIcon} alt="LingCraft: Learn English Daily App Icon" />
             </div>
             <p className="eyebrow">Legal Center</p>
-            <h1>Simple access to English Stories with AI policies.</h1>
+            <h1>Simple access to LingCraft: Learn English Daily policies.</h1>
             <p className="lede">
               Read the privacy policy, terms of use, or request support and data deletion in one place.
             </p>
@@ -331,11 +331,11 @@ function App() {
         <section className="support-layout">
           <article className="support-card support-hero">
             <p className="eyebrow">Support</p>
-            <h1>English Stories with AI Support</h1>
+            <h1>LingCraft: Learn English Daily Support</h1>
             <p className="lede">
-              Official support and account-deletion resource for English Stories with AI
+              Official support and account-deletion resource for LingCraft: Learn English Daily
               (<code>com.nxdinh94.ling_craft</code>), the Google Play app published by Alexander
-              Dson. Contact the English Stories with AI support team for help, privacy questions, or account and data
+              Dson. Contact the LingCraft: Learn English Daily support team for help, privacy questions, or account and data
               deletion requests.
             </p>
             <div className="cta-row support-action-row">
@@ -384,7 +384,7 @@ function App() {
           <article id="delete-account-and-data" className="support-card">
             <h2>Delete your account and data</h2>
             <p className="doc-paragraph deletion-intro">
-              To request deletion of your English Stories with AI account and associated
+              To request deletion of your LingCraft: Learn English Daily account and associated
               account-linked data, follow these steps. You do not need to reinstall the app to
               start a request.
             </p>
@@ -399,12 +399,12 @@ function App() {
                   >
                     nguyenxuandinh336@gmail.com
                   </a>{' '}
-                  with the subject <code>Delete my English Stories with AI account</code>.
+                  with the subject <code>Delete my LingCraft: Learn English Daily account</code>.
                 </div>
               </li>
               <li>
                 <div className="step-num">2</div>
-                <div className="step-text">In the email, include the email address linked to your English Stories with AI account.</div>
+                <div className="step-text">In the email, include the email address linked to your LingCraft: Learn English Daily account.</div>
               </li>
               <li>
                 <div className="step-num">3</div>
@@ -426,11 +426,11 @@ function App() {
             <ul className="doc-list-styled delete-warnings">
               <li>
                 <span className="warning-bullet">✓</span>
-                <div className="step-text">Account profile data linked to your authenticated English Stories with AI account.</div>
+                <div className="step-text">Account profile data linked to your authenticated LingCraft: Learn English Daily account.</div>
               </li>
               <li>
                 <span className="warning-bullet">✓</span>
-                <div className="step-text">Server-side account data, including saved preferences, vocabulary-related records, and other account-linked content stored for English Stories with AI.</div>
+                <div className="step-text">Server-side account data, including saved preferences, vocabulary-related records, and other account-linked content stored for LingCraft: Learn English Daily.</div>
               </li>
               <li>
                 <span className="warning-bullet">⚠️</span>

@@ -1,12 +1,12 @@
-# English Stories with AI Privacy Policy
+# LingCraft: Learn English Daily Privacy Policy
 
 Effective date: June 3, 2026
 
-This Privacy Policy applies to the English Stories with AI app (`com.nxdinh94.ling_craft`), published on Google Play by Alexander Dson and operated by Nguyen Xuan Dinh, as of June 3, 2026.
+This Privacy Policy applies to the LingCraft: Learn English Daily app (`com.nxdinh94.ling_craft`), published on Google Play by Alexander Dson and operated by Nguyen Xuan Dinh, as of June 3, 2026.
 
 ## 1. Overview
 
-English Stories with AI is an English-learning app that supports:
+LingCraft: Learn English Daily is an English-learning app that supports:
 
 - Account sign-in with email/password, email sign-in links, Google Sign-In, and Sign in with Apple
 - AI-assisted text generation, vocabulary help, text-to-speech, and voice vocabulary capture
@@ -43,7 +43,7 @@ The app uses data to:
 
 ## 4. Third-Party Services Used by the App
 
-English Stories with AI integrates with third-party services including:
+LingCraft: Learn English Daily integrates with third-party services including:
 
 - Google Firebase, including Firebase Authentication, Cloud Firestore, Firebase Analytics, and Firebase Crashlytics
 - Google Sign-In
@@ -118,7 +118,7 @@ Data may be retained:
 - Locally on your device until you remove it, sign out, clear app data, or uninstall the app
 - In Firebase/other connected services for as long as needed for app operation, account continuity, diagnostics, legal compliance, or until deleted by Nguyen Xuan Dinh
 
-English Stories with AI provides an in-app account-deletion path. You can also request deletion of your account and associated account-linked data through the web resource at https://lingcraft-privacy.vercel.app/support#delete-account-and-data.
+LingCraft: Learn English Daily provides an in-app account-deletion path. You can also request deletion of your account and associated account-linked data through the web resource at https://lingcraft-privacy.vercel.app/support#delete-account-and-data.
 
 ## 14. Your Choices
 
@@ -140,7 +140,7 @@ This Privacy Policy may be updated when the app's data practices change. Revised
 
 ## 17. Contact
 
-English Stories with AI is operated by Nguyen Xuan Dinh.
+LingCraft: Learn English Daily is operated by Nguyen Xuan Dinh.
 
 For privacy or support questions, contact:
 

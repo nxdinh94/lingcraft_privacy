@@ -1,28 +1,28 @@
-# English Stories with AI Terms of Use
+# LingCraft: Learn English Daily Terms of Use
 
 Effective date: December 14, 2026
 
-These Terms of Use govern use of the English Stories with AI app (`com.nxdinh94.ling_craft`), published on Google Play by Alexander Dson and operated by Nguyen Xuan Dinh, as of December 14, 2026.
+These Terms of Use govern use of the LingCraft: Learn English Daily app (`com.nxdinh94.ling_craft`), published on Google Play by Alexander Dson and operated by Nguyen Xuan Dinh, as of December 14, 2026.
 
 ## 1. Acceptance of Terms
 
-By accessing or using English Stories with AI, you agree to these Terms of Use. If you do not agree, do not use the app.
+By accessing or using LingCraft: Learn English Daily, you agree to these Terms of Use. If you do not agree, do not use the app.
 
 ## 2. Trader Status and Consumer Protection Disclosures
 
 For purposes of Google Play requirements, the European Union Digital Services Act (DSA), and applicable consumer protection laws in the European Economic Area (EEA), the United Kingdom (UK), and other jurisdictions:
 
 - Trader and publisher name: Alexander Dson (operated by Nguyen Xuan Dinh)
-- App covered: English Stories with AI (`com.nxdinh94.ling_craft`)
+- App covered: LingCraft: Learn English Daily (`com.nxdinh94.ling_craft`)
 - Trader status: Alexander Dson acts as a trader in relation to this app
 - Contact email: `nguyenxuandinh336@gmail.com`
 - Contact phone: `0384566800`
 
-Because trader status applies to English Stories with AI, mandatory consumer protection laws in the EEA, the UK, and your country of residence apply to your use of the app and any paid features or subscriptions you purchase. Nothing in these Terms excludes, restricts, or modifies any statutory consumer rights that cannot be waived by contract under applicable law.
+Because trader status applies to LingCraft: Learn English Daily, mandatory consumer protection laws in the EEA, the UK, and your country of residence apply to your use of the app and any paid features or subscriptions you purchase. Nothing in these Terms excludes, restricts, or modifies any statutory consumer rights that cannot be waived by contract under applicable law.
 
 ## 3. Description of the Service
 
-English Stories with AI is an English-learning application that includes features such as:
+LingCraft: Learn English Daily is an English-learning application that includes features such as:
 
 - User authentication
 - AI-generated learning content
@@ -67,7 +67,7 @@ You grant the app operator and required service providers a limited right to pro
 
 ## 7. AI Features and Output
 
-English Stories with AI uses external AI services for some generation, vocabulary, speech, and transcription functions.
+LingCraft: Learn English Daily uses external AI services for some generation, vocabulary, speech, and transcription functions.
 
 You understand and agree that:
 
@@ -75,7 +75,7 @@ You understand and agree that:
 - The app does not guarantee correctness, originality, fitness for purpose, or uninterrupted availability of AI outputs
 - You are responsible for reviewing and deciding how to use generated content
 
-English Stories with AI is not a substitute for professional educational, legal, medical, financial, or other expert advice.
+LingCraft: Learn English Daily is not a substitute for professional educational, legal, medical, financial, or other expert advice.
 
 ## 8. Voice, Audio, and Microphone Features
 
@@ -83,7 +83,7 @@ If you use voice vocabulary features, you authorize the app to access the microp
 
 ## 9. Subscriptions, In-App Purchases, Free Trials, Ads, and Virtual Balances
 
-English Stories with AI offers both free ad-supported access and paid features, including auto-renewing subscriptions, free trials (where offered), and in-app purchases.
+LingCraft: Learn English Daily offers both free ad-supported access and paid features, including auto-renewing subscriptions, free trials (where offered), and in-app purchases.
 
 Subscriptions and billing:
 
@@ -145,7 +145,7 @@ Nothing in these Terms limits or excludes liability for death or personal injury
 
 ## 16. Privacy
 
-Your use of English Stories with AI is also subject to the Privacy Policy. Please review the privacy document for details about data handling and third-party processing.
+Your use of LingCraft: Learn English Daily is also subject to the Privacy Policy. Please review the privacy document for details about data handling and third-party processing.
 
 ## 17. Changes to These Terms
 
@@ -153,7 +153,7 @@ These Terms of Use may be updated when the product, monetization, data flows, or
 
 ## 18. Trader Contact and Support
 
-English Stories with AI (`com.nxdinh94.ling_craft`) is published by trader Alexander Dson and operated by Nguyen Xuan Dinh.
+LingCraft: Learn English Daily (`com.nxdinh94.ling_craft`) is published by trader Alexander Dson and operated by Nguyen Xuan Dinh.
 
 For consumer rights inquiries, billing assistance, legal notices, or general support, contact:
 
